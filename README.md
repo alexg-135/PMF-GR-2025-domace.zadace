@@ -1,4 +1,5 @@
 # PMF: Građa računala
+
 ## Domaće zadaće (2025)
 
 - Kolegij: [Građa računala](https://web.math.pmf.unizg.hr/nastava/gr/)
@@ -47,9 +48,9 @@ Rješenje možete pronači [OVDJE](./DZ3-Zad2.x68) te službeno rješenje možet
 
 > Napišite program za _MC68000_ koji u vezanoj listi 8-bitnih (nenegativnih) BCD brojeva odreduje koliko ima neparnih brojeva. Taj broj treba zatim dodati na kraj te vezane liste. Početna adresa vezane liste dana je na adresi ```$6000``` dok je duljina vezane liste (tj. broj elemenata u vezanoj listi) dan 8-bitnom vrijednosti s adrese ```$6004```. List u vezanoj listi sastoji se od 32-bitne adrese idu´ceg lista i 8-bitnog BCD broja. Neka novi list bude spremljen od adrese ```$6020```. Pritom program ne smije koristiti neku od sljedećih instrukcija: ```AND```, ```ANDI```, ```DIVS```, ```DIVU```, ```SUB```, ```SUBA```, ```SUBI```, ```SUBQ```, ```SUBX```.
 
-Rješenja možete pronaći [OVDJE](./DZ4-Zad1.x68) te službena rješenja možete pronaći [OVDJE]()
+Rješenja možete pronaći [OVDJE](./DZ4-Zad1.x68) te službena rješenja možete pronaći [OVDJE](./DZ4-Zad1.x68)
 
-### Zadatak 2 ([PDF](./GR_DZ4_2526.pdf))
+### Zadatak 2 ([PDF](./rj-zad2-dz4-2526.X68))
 
 > Potrebno je napisati program za _MC68000_ koji će zbrojiti vrijednosti heksadecimalnih znamenki 64-bitnog nenegativnog broja i spremiti dobiveni 16-bitni rezultat na sljedeći način:
 >
@@ -59,7 +60,7 @@ rezultat. Rezultat koji funkcija sprema je vrijednost posljednje znamenke dobive
 > 2. Zatim napišite glavni program koji će upotrebom funkcije iz _podzadatka 1_ zbrojiti vrijednosti heksadekadskih znamenki 64-bitnog nenegativnog broja ```BROJ``` s adrese ```$6000``` te spremiti dobiveni zbroj u 16-bitnu varijablu ```REZULTAT``` s adrese ```$6020```. Pri upotrebi funkcije iz _podzadatka 1_ ona se poziva na svakom od dva 32-bitna dijela danog broja (pritom znamenke koje su dodane u sumu treba odgovarajućim
 shiftovima ukloniti iz odgovarajućeg dijela broja).
 
-Rješenje možete naći [OVDJE](./DZ4-Zad2.x68) te službeno rješenje možete naći [OVDJE]()
+Rješenje možete naći [OVDJE](./DZ4-Zad2.x68) te službeno rješenje možete naći [OVDJE](./rj-zad1-dz4-2526.X68)
 
 <!--## Riješenost:
 
